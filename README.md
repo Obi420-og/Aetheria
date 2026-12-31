@@ -28,7 +28,7 @@ Cross-platform installers are built by GitHub Actions on every `v*` tag and atta
 | Platform | Artifacts |
 |---|---|
 | Windows 10/11 (x64) | `Aetheria-Setup-<version>-x64.exe` (NSIS installer) |
-| Linux (x64) | `Aetheria-<version>-x64.AppImage`, `Aetheria-<version>-x64.tar.gz` |
+| Linux (x64) | `Aetheria-<version>-x86_64.AppImage`, `Aetheria-<version>-x64.tar.gz` |
 | macOS (x64 + Apple Silicon) | `Aetheria-<version>-mac-x64.dmg`, `Aetheria-<version>-mac-arm64.dmg`, plain `.zip` builds |
 
 The builds are unsigned (this is a hobby project without paid code-signing certificates):
