@@ -1,0 +1,10 @@
+node_modules/
+dist/
+.cache/
+*.log
+.DS_Store
+preview/_tmp/
+.aetheria-tools/
+.electron-cache/
+.electron-builder-cache/
+Singleton*

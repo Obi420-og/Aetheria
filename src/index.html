@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no" />
+    <meta name="color-scheme" content="dark" />
+    <meta name="theme-color" content="#04050d" />
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; media-src 'self' data:; connect-src 'self'; font-src 'self'; object-src 'none'; base-uri 'none'" />
+    <title>Aetheria — Escape the Rift</title>
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 64 64%27%3E%3Crect width=%2764%27 height=%2764%27 rx=%2712%27 fill=%27%23060912%27/%3E%3Cpath d=%27M32 8l18 16-6 26H20l-6-26z%27 fill=%27none%27 stroke=%27%2367f2ff%27 stroke-width=%273%27/%3E%3Cpath d=%27M32 8v42%27 stroke=%27%2367f2ff%27 stroke-width=%272%27/%3E%3C/svg%3E" />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <canvas id="game" width="1280" height="720" tabindex="0" aria-label="Aetheria game canvas"></canvas>
+    <div id="boot" class="boot">
+      <div class="boot-inner">
+        <div class="boot-mark">◈</div>
+        <div class="boot-title">AETHERIA</div>
+        <div class="boot-sub" id="boot-sub">CALIBRATING THE RIFT…</div>
+      </div>
+    </div>
+    <script type="module" src="./main.js"></script>
+  </body>
+</html>

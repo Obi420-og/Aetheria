@@ -1,0 +1,2748 @@
+{
+  "version": 1,
+  "generatedBy": "scripts/generate-vehicles.mjs",
+  "tierRules": {
+    "unlockLevel": "tier - 1",
+    "maxTier": 6
+  },
+  "vehicles": [
+    {
+      "id": "dustfang",
+      "name": "Dustfang",
+      "tier": 1,
+      "class": "rover",
+      "ability": "jump",
+      "cost": 0,
+      "tagline": "A scavenged runner that refuses to die.",
+      "description": "A scavenged runner that refuses to die. An all-rounder frame hand-built from whatever Etheria still lets you weld.",
+      "unlockLevel": 0,
+      "upgradeCostFactor": 0.75,
+      "upgradeCaps": {
+        "engine": 4,
+        "grip": 4,
+        "suspension": 5,
+        "armor": 5,
+        "core": 4
+      },
+      "upgradeAffinity": {
+        "engine": 1.02,
+        "grip": 0.98,
+        "suspension": 0.98,
+        "armor": 1.04,
+        "core": 0.98
+      },
+      "stats": {
+        "mass": 433,
+        "power": 4422,
+        "topSpeed": 31.46,
+        "grip": 1.02,
+        "durability": 99,
+        "suspensionStiffness": 22530,
+        "suspensionDamping": 1855,
+        "restLength": 0.31,
+        "chassis": {
+          "length": 2.56,
+          "height": 0.6,
+          "mountY": -0.1
+        },
+        "axles": [
+          {
+            "x": -0.87,
+            "radius": 0.35,
+            "drive": true
+          },
+          {
+            "x": 0.87,
+            "radius": 0.35,
+            "drive": true
+          }
+        ],
+        "charge": {
+          "max": 100,
+          "regen": 11.8,
+          "cost": 32,
+          "cooldown": 0.5
+        },
+        "ability": {
+          "type": "jump",
+          "jumpVelocity": 4.96
+        }
+      },
+      "visual": {
+        "style": "rover",
+        "length": 2.56,
+        "height": 0.6,
+        "nose": 0.31,
+        "cabinX": 0.09,
+        "cabinW": 0.37,
+        "cabinH": 0.89,
+        "spoiler": false,
+        "plow": false,
+        "spikes": true,
+        "antenna": true,
+        "tanks": 1,
+        "wings": false,
+        "thrusters": false,
+        "cage": true,
+        "treads": false,
+        "turret": false,
+        "hover": false,
+        "colors": {
+          "primary": "#7f5e34",
+          "secondary": "#424123",
+          "glow": "#51d8f6",
+          "metal": "#928b74"
+        }
+      }
+    },
+    {
+      "id": "mossback_crawler",
+      "name": "Mossback Crawler",
+      "tier": 1,
+      "class": "crawler",
+      "ability": "jump",
+      "cost": 220,
+      "tagline": "Six wheels, one stubborn heart.",
+      "description": "Six wheels, one stubborn heart. An articulated six-wheel chassis that walks over rubble the others have to jump.",
+      "unlockLevel": 0,
+      "upgradeCostFactor": 0.84,
+      "upgradeCaps": {
+        "engine": 4,
+        "grip": 6,
+        "suspension": 5,
+        "armor": 4,
+        "core": 3
+      },
+      "upgradeAffinity": {
+        "engine": 0.96,
+        "grip": 1.1,
+        "suspension": 1.16,
+        "armor": 1.04,
+        "core": 0.97
+      },
+      "stats": {
+        "mass": 491,
+        "power": 4780,
+        "topSpeed": 29.07,
+        "grip": 1.05,
+        "durability": 103,
+        "suspensionStiffness": 18744,
+        "suspensionDamping": 1611,
+        "restLength": 0.31,
+        "chassis": {
+          "length": 2.96,
+          "height": 0.59,
+          "mountY": -0.09
+        },
+        "axles": [
+          {
+            "x": -1.12,
+            "radius": 0.32,
+            "drive": true
+          },
+          {
+            "x": -0.06,
+            "radius": 0.32,
+            "drive": true
+          },
+          {
+            "x": 1.01,
+            "radius": 0.32,
+            "drive": true
+          }
+        ],
+        "charge": {
+          "max": 100,
+          "regen": 11.8,
+          "cost": 32,
+          "cooldown": 0.5
+        },
+        "ability": {
+          "type": "jump",
+          "jumpVelocity": 4.96
+        }
+      },
+      "visual": {
+        "style": "crawler",
+        "length": 2.96,
+        "height": 0.59,
+        "nose": 0.33,
+        "cabinX": 0.07,
+        "cabinW": 0.3,
+        "cabinH": 0.85,
+        "spoiler": true,
+        "plow": false,
+        "spikes": true,
+        "antenna": true,
+        "tanks": 1,
+        "wings": false,
+        "thrusters": false,
+        "cage": false,
+        "treads": false,
+        "turret": false,
+        "hover": false,
+        "colors": {
+          "primary": "#347f74",
+          "secondary": "#233942",
+          "glow": "#f651a7",
+          "metal": "#749192"
+        }
+      }
+    },
+    {
+      "id": "glimmer_skiff",
+      "name": "Glimmer Skiff",
+      "tier": 1,
+      "class": "skimmer",
+      "ability": "boost",
+      "cost": 320,
+      "tagline": "A crystalline hull that skims the aether.",
+      "description": "A crystalline hull that skims the aether. A hover-sled drivetrain wrapped in glassy crystal panels. Light, fast, fragile.",
+      "unlockLevel": 0,
+      "upgradeCostFactor": 0.78,
+      "upgradeCaps": {
+        "engine": 4,
+        "grip": 3,
+        "suspension": 3,
+        "armor": 3,
+        "core": 5
+      },
+      "upgradeAffinity": {
+        "engine": 1.02,
+        "grip": 0.98,
+        "suspension": 0.9,
+        "armor": 0.87,
+        "core": 1.1
+      },
+      "stats": {
+        "mass": 368,
+        "power": 4135,
+        "topSpeed": 35.78,
+        "grip": 0.93,
+        "durability": 85,
+        "suspensionStiffness": 12891,
+        "suspensionDamping": 1232,
+        "restLength": 0.31,
+        "chassis": {
+          "length": 2.76,
+          "height": 0.49,
+          "mountY": -0.08
+        },
+        "axles": [
+          {
+            "x": -0.94,
+            "radius": 0.33,
+            "drive": true
+          },
+          {
+            "x": 0.94,
+            "radius": 0.33,
+            "drive": true
+          }
+        ],
+        "charge": {
+          "max": 100,
+          "regen": 11.8,
+          "cost": 38,
+          "cooldown": 1
+        },
+        "ability": {
+          "type": "boost",
+          "duration": 1.25,
+          "thrust": 0.8
+        }
+      },
+      "visual": {
+        "style": "skimmer",
+        "length": 2.76,
+        "height": 0.49,
+        "nose": 0.43,
+        "cabinX": -0.08,
+        "cabinW": 0.33,
+        "cabinH": 0.66,
+        "spoiler": false,
+        "plow": false,
+        "spikes": false,
+        "antenna": false,
+        "tanks": 2,
+        "wings": true,
+        "thrusters": true,
+        "cage": false,
+        "treads": false,
+        "turret": false,
+        "hover": true,
+        "colors": {
+          "primary": "#7f3475",
+          "secondary": "#422330",
+          "glow": "#77f651",
+          "metal": "#927488"
+        }
+      }
+    },
+    {
+      "id": "ember_mule",
+      "name": "Ember Mule",
+      "tier": 2,
+      "class": "hauler",
+      "ability": "jump",
+      "cost": 650,
+      "tagline": "Hauls salvage and bad intentions.",
+      "description": "Hauls salvage and bad intentions. A long, heavy cargo frame carrying tanks, spare wheels and a lot of stubbornness.",
+      "unlockLevel": 1,
+      "upgradeCostFactor": 0.95,
+      "upgradeCaps": {
+        "engine": 6,
+        "grip": 5,
+        "suspension": 5,
+        "armor": 6,
+        "core": 5
+      },
+      "upgradeAffinity": {
+        "engine": 1.01,
+        "grip": 0.98,
+        "suspension": 0.98,
+        "armor": 1.09,
+        "core": 0.97
+      },
+      "stats": {
+        "mass": 665,
+        "power": 7388,
+        "topSpeed": 30.49,
+        "grip": 1,
+        "durability": 153,
+        "suspensionStiffness": 19212,
+        "suspensionDamping": 1981,
+        "restLength": 0.35,
+        "chassis": {
+          "length": 3.68,
+          "height": 0.79,
+          "mountY": -0.13
+        },
+        "axles": [
+          {
+            "x": -1.4,
+            "radius": 0.42,
+            "drive": true
+          },
+          {
+            "x": -0.07,
+            "radius": 0.42,
+            "drive": true
+          },
+          {
+            "x": 1.25,
+            "radius": 0.42,
+            "drive": true
+          }
+        ],
+        "charge": {
+          "max": 100,
+          "regen": 12.6,
+          "cost": 32,
+          "cooldown": 0.5
+        },
+        "ability": {
+          "type": "jump",
+          "jumpVelocity": 5.22
+        }
+      },
+      "visual": {
+        "style": "hauler",
+        "length": 3.68,
+        "height": 0.79,
+        "nose": 0.37,
+        "cabinX": -0.12,
+        "cabinW": 0.33,
+        "cabinH": 0.75,
+        "spoiler": false,
+        "plow": true,
+        "spikes": true,
+        "antenna": false,
+        "tanks": 0,
+        "wings": true,
+        "thrusters": false,
+        "cage": false,
+        "treads": false,
+        "turret": false,
+        "hover": false,
+        "colors": {
+          "primary": "#478436",
+          "secondary": "#25442b",
+          "glow": "#9451f6",
+          "metal": "#799679"
+        }
+      }
+    },
+    {
+      "id": "cinder_ram",
+      "name": "Cinder Ram",
+      "tier": 2,
+      "class": "rover",
+      "ability": "ram",
+      "cost": 820,
+      "tagline": "A battering ram with a roll cage.",
+      "description": "A battering ram with a roll cage. An all-rounder frame hand-built from whatever Etheria still lets you weld.",
+      "unlockLevel": 1,
+      "upgradeCostFactor": 0.9,
+      "upgradeCaps": {
+        "engine": 4,
+        "grip": 4,
+        "suspension": 5,
+        "armor": 5,
+        "core": 5
+      },
+      "upgradeAffinity": {
+        "engine": 1.03,
+        "grip": 1.02,
+        "suspension": 0.99,
+        "armor": 0.97,
+        "core": 1.04
+      },
+      "stats": {
+        "mass": 531,
+        "power": 6137,
+        "topSpeed": 34.92,
+        "grip": 1.02,
+        "durability": 135,
+        "suspensionStiffness": 26568,
+        "suspensionDamping": 2231,
+        "restLength": 0.32,
+        "chassis": {
+          "length": 2.82,
+          "height": 0.66,
+          "mountY": -0.11
+        },
+        "axles": [
+          {
+            "x": -0.96,
+            "radius": 0.39,
+            "drive": true
+          },
+          {
+            "x": 0.96,
+            "radius": 0.39,
+            "drive": true
+          }
+        ],
+        "charge": {
+          "max": 100,
+          "regen": 12.6,
+          "cost": 38,
+          "cooldown": 1.6
+        },
+        "ability": {
+          "type": "ram",
+          "duration": 1.32,
+          "thrust": 0.45,
+          "damageScale": 0.15
+        }
+      },
+      "visual": {
+        "style": "rover",
+        "length": 2.82,
+        "height": 0.66,
+        "nose": 0.42,
+        "cabinX": 0.02,
+        "cabinW": 0.3,
+        "cabinH": 0.55,
+        "spoiler": false,
+        "plow": false,
+        "spikes": false,
+        "antenna": false,
+        "tanks": 0,
+        "wings": true,
+        "thrusters": false,
+        "cage": true,
+        "treads": false,
+        "turret": false,
+        "hover": false,
+        "colors": {
+          "primary": "#3b3684",
+          "secondary": "#352544",
+          "glow": "#f6c451",
+          "metal": "#807996"
+        }
+      }
+    },
+    {
+      "id": "thornwake",
+      "name": "Thornwake",
+      "tier": 2,
+      "class": "racer",
+      "ability": "boost",
+      "cost": 950,
+      "tagline": "Fast, spiked, and entirely unreasonable.",
+      "description": "Fast, spiked, and entirely unreasonable. A wedge of speed with the bare minimum of everything except engine.",
+      "unlockLevel": 1,
+      "upgradeCostFactor": 0.92,
+      "upgradeCaps": {
+        "engine": 6,
+        "grip": 5,
+        "suspension": 5,
+        "armor": 4,
+        "core": 6
+      },
+      "upgradeAffinity": {
+        "engine": 1.17,
+        "grip": 1.04,
+        "suspension": 0.96,
+        "armor": 0.84,
+        "core": 1.05
+      },
+      "stats": {
+        "mass": 489,
+        "power": 7168,
+        "topSpeed": 41.46,
+        "grip": 0.95,
+        "durability": 111,
+        "suspensionStiffness": 26616,
+        "suspensionDamping": 1837,
+        "restLength": 0.32,
+        "chassis": {
+          "length": 2.99,
+          "height": 0.56,
+          "mountY": -0.09
+        },
+        "axles": [
+          {
+            "x": -1.02,
+            "radius": 0.46,
+            "drive": true
+          },
+          {
+            "x": 1.02,
+            "radius": 0.37,
+            "drive": true
+          }
+        ],
+        "charge": {
+          "max": 100,
+          "regen": 12.6,
+          "cost": 38,
+          "cooldown": 1
+        },
+        "ability": {
+          "type": "boost",
+          "duration": 1.3,
+          "thrust": 0.8
+        }
+      },
+      "visual": {
+        "style": "racer",
+        "length": 2.99,
+        "height": 0.56,
+        "nose": 0.29,
+        "cabinX": -0.13,
+        "cabinW": 0.27,
+        "cabinH": 0.74,
+        "spoiler": true,
+        "plow": false,
+        "spikes": true,
+        "antenna": true,
+        "tanks": 2,
+        "wings": false,
+        "thrusters": true,
+        "cage": false,
+        "treads": false,
+        "turret": false,
+        "hover": false,
+        "colors": {
+          "primary": "#845236",
+          "secondary": "#443e25",
+          "glow": "#51f6f4",
+          "metal": "#968979"
+        }
+      }
+    },
+    {
+      "id": "talon_skimmer",
+      "name": "Talon Skimmer",
+      "tier": 2,
+      "class": "skimmer",
+      "ability": "glide",
+      "cost": 1100,
+      "tagline": "It floats over the cracks in the world.",
+      "description": "It floats over the cracks in the world. A hover-sled drivetrain wrapped in glassy crystal panels. Light, fast, fragile.",
+      "unlockLevel": 1,
+      "upgradeCostFactor": 0.9,
+      "upgradeCaps": {
+        "engine": 5,
+        "grip": 6,
+        "suspension": 3,
+        "armor": 3,
+        "core": 5
+      },
+      "upgradeAffinity": {
+        "engine": 1.02,
+        "grip": 0.96,
+        "suspension": 0.88,
+        "armor": 0.89,
+        "core": 1.09
+      },
+      "stats": {
+        "mass": 448,
+        "power": 6298,
+        "topSpeed": 38.23,
+        "grip": 0.95,
+        "durability": 115,
+        "suspensionStiffness": 14997,
+        "suspensionDamping": 1466,
+        "restLength": 0.32,
+        "chassis": {
+          "length": 3.1,
+          "height": 0.53,
+          "mountY": -0.08
+        },
+        "axles": [
+          {
+            "x": -1.05,
+            "radius": 0.34,
+            "drive": true
+          },
+          {
+            "x": 1.05,
+            "radius": 0.34,
+            "drive": true
+          }
+        ],
+        "charge": {
+          "max": 100,
+          "regen": 12.6,
+          "cost": 32,
+          "cooldown": 1
+        },
+        "ability": {
+          "type": "glide",
+          "duration": 1.96,
+          "gravityScale": 0.32
+        }
+      },
+      "visual": {
+        "style": "skimmer",
+        "length": 3.1,
+        "height": 0.53,
+        "nose": 0.32,
+        "cabinX": -0.03,
+        "cabinW": 0.28,
+        "cabinH": 0.64,
+        "spoiler": true,
+        "plow": false,
+        "spikes": false,
+        "antenna": true,
+        "tanks": 0,
+        "wings": true,
+        "thrusters": true,
+        "cage": false,
+        "treads": false,
+        "turret": false,
+        "hover": true,
+        "colors": {
+          "primary": "#368469",
+          "secondary": "#254244",
+          "glow": "#f651c7",
+          "metal": "#799691"
+        }
+      }
+    },
+    {
+      "id": "quake_crawler",
+      "name": "Quake Crawler",
+      "tier": 3,
+      "class": "crawler",
+      "ability": "jump",
+      "cost": 1550,
+      "tagline": "Built to walk where the ground gives up.",
+      "description": "Built to walk where the ground gives up. An articulated six-wheel chassis that walks over rubble the others have to jump.",
+      "unlockLevel": 2,
+      "upgradeCostFactor": 1.06,
+      "upgradeCaps": {
+        "engine": 6,
+        "grip": 6,
+        "suspension": 7,
+        "armor": 6,
+        "core": 6
+      },
+      "upgradeAffinity": {
+        "engine": 0.99,
+        "grip": 1.06,
+        "suspension": 1.18,
+        "armor": 1.01,
+        "core": 1
+      },
+      "stats": {
+        "mass": 713,
+        "power": 9189,
+        "topSpeed": 33.7,
+        "grip": 1.08,
+        "durability": 179,
+        "suspensionStiffness": 24907,
+        "suspensionDamping": 2238,
+        "restLength": 0.32,
+        "chassis": {
+          "length": 3.34,
+          "height": 0.7,
+          "mountY": -0.11
+        },
+        "axles": [
+          {
+            "x": -1.27,
+            "radius": 0.39,
+            "drive": true
+          },
+          {
+            "x": -0.07,
+            "radius": 0.39,
+            "drive": true
+          },
+          {
+            "x": 1.14,
+            "radius": 0.39,
+            "drive": true
+          }
+        ],
+        "charge": {
+          "max": 100,
+          "regen": 13.4,
+          "cost": 32,
+          "cooldown": 0.5
+        },
+        "ability": {
+          "type": "jump",
+          "jumpVelocity": 5.48
+        }
+      },
+      "visual": {
+        "style": "crawler",
+        "length": 3.34,
+        "height": 0.7,
+        "nose": 0.36,
+        "cabinX": 0.08,
+        "cabinW": 0.32,
+        "cabinH": 0.55,
+        "spoiler": false,
+        "plow": false,
+        "spikes": true,
+        "antenna": true,
+        "tanks": 0,
+        "wings": false,
+        "thrusters": false,
+        "cage": false,
+        "treads": false,
+        "turret": false,
+        "hover": false,
+        "colors": {
+          "primary": "#883871",
+          "secondary": "#47262f",
+          "glow": "#5df651",
+          "metal": "#997d8b"
+        }
+      }
+    },
+    {
+      "id": "wraith_sledge",
+      "name": "Wraith Sledge",
+      "tier": 3,
+      "class": "sled",
+      "ability": "boost",
+      "cost": 1800,
+      "tagline": "A ghost-pale sled that leaves only light behind.",
+      "description": "A ghost-pale sled that leaves only light behind. A low-slung hover sled tuned for long, drifting airtime.",
+      "unlockLevel": 2,
+      "upgradeCostFactor": 1.06,
+      "upgradeCaps": {
+        "engine": 6,
+        "grip": 5,
+        "suspension": 7,
+        "armor": 5,
+        "core": 7
+      },
+      "upgradeAffinity": {
+        "engine": 0.99,
+        "grip": 0.96,
+        "suspension": 1.03,
+        "armor": 0.92,
+        "core": 1.1
+      },
+      "stats": {
+        "mass": 606,
+        "power": 8584,
+        "topSpeed": 39.43,
+        "grip": 1.03,
+        "durability": 161,
+        "suspensionStiffness": 23217,
+        "suspensionDamping": 2122,
+        "restLength": 0.32,
+        "chassis": {
+          "length": 3.26,
+          "height": 0.59,
+          "mountY": -0.09
+        },
+        "axles": [
+          {
+            "x": -1.11,
+            "radius": 0.42,
+            "drive": true
+          },
+          {
+            "x": 1.11,
+            "radius": 0.42,
+            "drive": true
+          }
+        ],
+        "charge": {
+          "max": 100,
+          "regen": 13.4,
+          "cost": 38,
+          "cooldown": 1
+        },
+        "ability": {
+          "type": "boost",
+          "duration": 1.35,
+          "thrust": 0.8
+        }
+      },
+      "visual": {
+        "style": "sled",
+        "length": 3.26,
+        "height": 0.59,
+        "nose": 0.34,
+        "cabinX": -0.13,
+        "cabinW": 0.28,
+        "cabinH": 0.68,
+        "spoiler": true,
+        "plow": false,
+        "spikes": true,
+        "antenna": true,
+        "tanks": 0,
+        "wings": true,
+        "thrusters": false,
+        "cage": false,
+        "treads": false,
+        "turret": false,
+        "hover": true,
+        "colors": {
+          "primary": "#598838",
+          "secondary": "#264727",
+          "glow": "#7451f6",
+          "metal": "#83997d"
+        }
+      }
+    },
+    {
+      "id": "aether_wasp",
+      "name": "Aether Wasp",
+      "tier": 3,
+      "class": "racer",
+      "ability": "boost",
+      "cost": 2050,
+      "tagline": "A stinger on wheels, all venom and speed.",
+      "description": "A stinger on wheels, all venom and speed. A wedge of speed with the bare minimum of everything except engine.",
+      "unlockLevel": 2,
+      "upgradeCostFactor": 1.01,
+      "upgradeCaps": {
+        "engine": 7,
+        "grip": 6,
+        "suspension": 7,
+        "armor": 6,
+        "core": 6
+      },
+      "upgradeAffinity": {
+        "engine": 1.19,
+        "grip": 1.01,
+        "suspension": 1,
+        "armor": 0.84,
+        "core": 1.01
+      },
+      "stats": {
+        "mass": 605,
+        "power": 9564,
+        "topSpeed": 43.53,
+        "grip": 0.95,
+        "durability": 135,
+        "suspensionStiffness": 34297,
+        "suspensionDamping": 2319,
+        "restLength": 0.32,
+        "chassis": {
+          "length": 3.18,
+          "height": 0.57,
+          "mountY": -0.09
+        },
+        "axles": [
+          {
+            "x": -1.08,
+            "radius": 0.5,
+            "drive": true
+          },
+          {
+            "x": 1.08,
+            "radius": 0.4,
+            "drive": true
+          }
+        ],
+        "charge": {
+          "max": 100,
+          "regen": 13.4,
+          "cost": 38,
+          "cooldown": 1
+        },
+        "ability": {
+          "type": "boost",
+          "duration": 1.35,
+          "thrust": 0.8
+        }
+      },
+      "visual": {
+        "style": "racer",
+        "length": 3.18,
+        "height": 0.57,
+        "nose": 0.26,
+        "cabinX": -0.09,
+        "cabinW": 0.31,
+        "cabinH": 0.55,
+        "spoiler": true,
+        "plow": true,
+        "spikes": true,
+        "antenna": false,
+        "tanks": 0,
+        "wings": false,
+        "thrusters": true,
+        "cage": false,
+        "treads": false,
+        "turret": false,
+        "hover": false,
+        "colors": {
+          "primary": "#384288",
+          "secondary": "#302647",
+          "glow": "#f6a551",
+          "metal": "#7f7d99"
+        }
+      }
+    },
+    {
+      "id": "sylvan_hauler",
+      "name": "Sylvan Hauler",
+      "tier": 3,
+      "class": "hauler",
+      "ability": "shield",
+      "cost": 2350,
+      "tagline": "Carries a living grove in its armored belly.",
+      "description": "Carries a living grove in its armored belly. A long, heavy cargo frame carrying tanks, spare wheels and a lot of stubbornness.",
+      "unlockLevel": 2,
+      "upgradeCostFactor": 1.12,
+      "upgradeCaps": {
+        "engine": 6,
+        "grip": 7,
+        "suspension": 6,
+        "armor": 7,
+        "core": 4
+      },
+      "upgradeAffinity": {
+        "engine": 1.04,
+        "grip": 0.98,
+        "suspension": 1.02,
+        "armor": 1.14,
+        "core": 0.95
+      },
+      "stats": {
+        "mass": 815,
+        "power": 9536,
+        "topSpeed": 32.27,
+        "grip": 1,
+        "durability": 202,
+        "suspensionStiffness": 24622,
+        "suspensionDamping": 2483,
+        "restLength": 0.35,
+        "chassis": {
+          "length": 3.74,
+          "height": 0.83,
+          "mountY": -0.13
+        },
+        "axles": [
+          {
+            "x": -1.42,
+            "radius": 0.47,
+            "drive": true
+          },
+          {
+            "x": -0.07,
+            "radius": 0.47,
+            "drive": true
+          },
+          {
+            "x": 1.27,
+            "radius": 0.47,
+            "drive": true
+          }
+        ],
+        "charge": {
+          "max": 100,
+          "regen": 13.4,
+          "cost": 45,
+          "cooldown": 2.8
+        },
+        "ability": {
+          "type": "shield",
+          "duration": 1.74
+        }
+      },
+      "visual": {
+        "style": "hauler",
+        "length": 3.74,
+        "height": 0.83,
+        "nose": 0.41,
+        "cabinX": -0.09,
+        "cabinW": 0.37,
+        "cabinH": 0.68,
+        "spoiler": false,
+        "plow": true,
+        "spikes": false,
+        "antenna": true,
+        "tanks": 0,
+        "wings": true,
+        "thrusters": false,
+        "cage": false,
+        "treads": false,
+        "turret": false,
+        "hover": false,
+        "colors": {
+          "primary": "#884538",
+          "secondary": "#473a26",
+          "glow": "#51f6d5",
+          "metal": "#99877d"
+        }
+      }
+    },
+    {
+      "id": "riftback",
+      "name": "Riftback",
+      "tier": 3,
+      "class": "crawler",
+      "ability": "glide",
+      "cost": 2650,
+      "tagline": "Its idle hum bends nearby rain into rings.",
+      "description": "Its idle hum bends nearby rain into rings. An articulated six-wheel chassis that walks over rubble the others have to jump.",
+      "unlockLevel": 2,
+      "upgradeCostFactor": 1.12,
+      "upgradeCaps": {
+        "engine": 6,
+        "grip": 6,
+        "suspension": 7,
+        "armor": 6,
+        "core": 5
+      },
+      "upgradeAffinity": {
+        "engine": 0.97,
+        "grip": 1.08,
+        "suspension": 1.1,
+        "armor": 1.07,
+        "core": 0.95
+      },
+      "stats": {
+        "mass": 739,
+        "power": 9418,
+        "topSpeed": 33.71,
+        "grip": 1.05,
+        "durability": 174,
+        "suspensionStiffness": 27829,
+        "suspensionDamping": 2409,
+        "restLength": 0.32,
+        "chassis": {
+          "length": 3.33,
+          "height": 0.7,
+          "mountY": -0.11
+        },
+        "axles": [
+          {
+            "x": -1.27,
+            "radius": 0.39,
+            "drive": true
+          },
+          {
+            "x": -0.07,
+            "radius": 0.39,
+            "drive": true
+          },
+          {
+            "x": 1.13,
+            "radius": 0.39,
+            "drive": true
+          }
+        ],
+        "charge": {
+          "max": 100,
+          "regen": 13.4,
+          "cost": 32,
+          "cooldown": 1
+        },
+        "ability": {
+          "type": "glide",
+          "duration": 2.04,
+          "gravityScale": 0.32
+        }
+      },
+      "visual": {
+        "style": "crawler",
+        "length": 3.33,
+        "height": 0.7,
+        "nose": 0.34,
+        "cabinX": -0.13,
+        "cabinW": 0.29,
+        "cabinH": 0.55,
+        "spoiler": false,
+        "plow": false,
+        "spikes": true,
+        "antenna": false,
+        "tanks": 0,
+        "wings": true,
+        "thrusters": false,
+        "cage": false,
+        "treads": false,
+        "turret": false,
+        "hover": false,
+        "colors": {
+          "primary": "#38885d",
+          "secondary": "#264743",
+          "glow": "#f651e7",
+          "metal": "#7d998f"
+        }
+      }
+    },
+    {
+      "id": "glass_titan",
+      "name": "Glass Titan",
+      "tier": 4,
+      "class": "tank",
+      "ability": "shield",
+      "cost": 3600,
+      "tagline": "A walking storm shelter plated in prism-glass.",
+      "description": "A walking storm shelter plated in prism-glass. A tracked fortress. Slow to turn, impossible to ignore, armored to the skyward edge.",
+      "unlockLevel": 3,
+      "upgradeCostFactor": 1.41,
+      "upgradeCaps": {
+        "engine": 6,
+        "grip": 9,
+        "suspension": 8,
+        "armor": 8,
+        "core": 7
+      },
+      "upgradeAffinity": {
+        "engine": 1.03,
+        "grip": 1.07,
+        "suspension": 1.12,
+        "armor": 1.24,
+        "core": 0.98
+      },
+      "stats": {
+        "mass": 1156,
+        "power": 13889,
+        "topSpeed": 32.2,
+        "grip": 1.1,
+        "durability": 269,
+        "suspensionStiffness": 53643,
+        "suspensionDamping": 5791,
+        "restLength": 0.36,
+        "chassis": {
+          "length": 3.83,
+          "height": 0.96,
+          "mountY": -0.15
+        },
+        "axles": [
+          {
+            "x": -1.3,
+            "radius": 0.6,
+            "drive": true
+          },
+          {
+            "x": 1.3,
+            "radius": 0.6,
+            "drive": true
+          }
+        ],
+        "charge": {
+          "max": 100,
+          "regen": 14.2,
+          "cost": 45,
+          "cooldown": 2.8
+        },
+        "ability": {
+          "type": "shield",
+          "duration": 1.82
+        }
+      },
+      "visual": {
+        "style": "tank",
+        "length": 3.83,
+        "height": 0.96,
+        "nose": 0.29,
+        "cabinX": 0.08,
+        "cabinW": 0.38,
+        "cabinH": 0.77,
+        "spoiler": false,
+        "plow": true,
+        "spikes": true,
+        "antenna": false,
+        "tanks": 1,
+        "wings": false,
+        "thrusters": true,
+        "cage": false,
+        "treads": true,
+        "turret": true,
+        "hover": false,
+        "colors": {
+          "primary": "#8c3984",
+          "secondary": "#4a2837",
+          "glow": "#7df651",
+          "metal": "#9c8194"
+        }
+      }
+    },
+    {
+      "id": "storm_lancer",
+      "name": "Storm Lancer",
+      "tier": 4,
+      "class": "racer",
+      "ability": "boost",
+      "cost": 4200,
+      "tagline": "A bolt of intent with a seat bolted on.",
+      "description": "A bolt of intent with a seat bolted on. A wedge of speed with the bare minimum of everything except engine.",
+      "unlockLevel": 3,
+      "upgradeCostFactor": 1.18,
+      "upgradeCaps": {
+        "engine": 9,
+        "grip": 7,
+        "suspension": 8,
+        "armor": 7,
+        "core": 6
+      },
+      "upgradeAffinity": {
+        "engine": 1.14,
+        "grip": 1.04,
+        "suspension": 1.04,
+        "armor": 0.85,
+        "core": 1.06
+      },
+      "stats": {
+        "mass": 705,
+        "power": 12946,
+        "topSpeed": 47.58,
+        "grip": 0.98,
+        "durability": 161,
+        "suspensionStiffness": 36620,
+        "suspensionDamping": 2587,
+        "restLength": 0.33,
+        "chassis": {
+          "length": 3.23,
+          "height": 0.63,
+          "mountY": -0.1
+        },
+        "axles": [
+          {
+            "x": -1.1,
+            "radius": 0.54,
+            "drive": true
+          },
+          {
+            "x": 1.1,
+            "radius": 0.44,
+            "drive": true
+          }
+        ],
+        "charge": {
+          "max": 100,
+          "regen": 14.2,
+          "cost": 38,
+          "cooldown": 1
+        },
+        "ability": {
+          "type": "boost",
+          "duration": 1.4,
+          "thrust": 0.8
+        }
+      },
+      "visual": {
+        "style": "racer",
+        "length": 3.23,
+        "height": 0.63,
+        "nose": 0.41,
+        "cabinX": -0.14,
+        "cabinW": 0.27,
+        "cabinH": 0.6,
+        "spoiler": true,
+        "plow": false,
+        "spikes": false,
+        "antenna": false,
+        "tanks": 0,
+        "wings": true,
+        "thrusters": true,
+        "cage": false,
+        "treads": false,
+        "turret": false,
+        "hover": false,
+        "colors": {
+          "primary": "#6c8c39",
+          "secondary": "#2e4a28",
+          "glow": "#5551f6",
+          "metal": "#8c9c81"
+        }
+      }
+    },
+    {
+      "id": "umbral_stalker",
+      "name": "Umbral Stalker",
+      "tier": 4,
+      "class": "crawler",
+      "ability": "glide",
+      "cost": 4800,
+      "tagline": "It hunts the spaces between two shadows.",
+      "description": "It hunts the spaces between two shadows. An articulated six-wheel chassis that walks over rubble the others have to jump.",
+      "unlockLevel": 3,
+      "upgradeCostFactor": 1.22,
+      "upgradeCaps": {
+        "engine": 7,
+        "grip": 9,
+        "suspension": 8,
+        "armor": 7,
+        "core": 6
+      },
+      "upgradeAffinity": {
+        "engine": 0.95,
+        "grip": 1.08,
+        "suspension": 1.14,
+        "armor": 1.04,
+        "core": 0.99
+      },
+      "stats": {
+        "mass": 922,
+        "power": 12034,
+        "topSpeed": 35.31,
+        "grip": 1.05,
+        "durability": 229,
+        "suspensionStiffness": 31895,
+        "suspensionDamping": 2880,
+        "restLength": 0.33,
+        "chassis": {
+          "length": 3.62,
+          "height": 0.79,
+          "mountY": -0.13
+        },
+        "axles": [
+          {
+            "x": -1.38,
+            "radius": 0.45,
+            "drive": true
+          },
+          {
+            "x": -0.07,
+            "radius": 0.45,
+            "drive": true
+          },
+          {
+            "x": 1.23,
+            "radius": 0.45,
+            "drive": true
+          }
+        ],
+        "charge": {
+          "max": 100,
+          "regen": 14.2,
+          "cost": 32,
+          "cooldown": 1
+        },
+        "ability": {
+          "type": "glide",
+          "duration": 2.12,
+          "gravityScale": 0.32
+        }
+      },
+      "visual": {
+        "style": "crawler",
+        "length": 3.62,
+        "height": 0.79,
+        "nose": 0.41,
+        "cabinX": -0.03,
+        "cabinW": 0.36,
+        "cabinH": 0.64,
+        "spoiler": false,
+        "plow": true,
+        "spikes": false,
+        "antenna": false,
+        "tanks": 0,
+        "wings": false,
+        "thrusters": false,
+        "cage": false,
+        "treads": false,
+        "turret": false,
+        "hover": false,
+        "colors": {
+          "primary": "#39548c",
+          "secondary": "#2c284a",
+          "glow": "#f68551",
+          "metal": "#81849c"
+        }
+      }
+    },
+    {
+      "id": "prism_warden",
+      "name": "Prism Warden",
+      "tier": 4,
+      "class": "tank",
+      "ability": "shield",
+      "cost": 5400,
+      "tagline": "A ward against the dark, wrapped in steel.",
+      "description": "A ward against the dark, wrapped in steel. A tracked fortress. Slow to turn, impossible to ignore, armored to the skyward edge.",
+      "unlockLevel": 3,
+      "upgradeCostFactor": 1.4,
+      "upgradeCaps": {
+        "engine": 5,
+        "grip": 8,
+        "suspension": 8,
+        "armor": 7,
+        "core": 7
+      },
+      "upgradeAffinity": {
+        "engine": 1.02,
+        "grip": 1.08,
+        "suspension": 1.13,
+        "armor": 1.25,
+        "core": 1
+      },
+      "stats": {
+        "mass": 1165,
+        "power": 13473,
+        "topSpeed": 32.34,
+        "grip": 1.11,
+        "durability": 274,
+        "suspensionStiffness": 60764,
+        "suspensionDamping": 6187,
+        "restLength": 0.36,
+        "chassis": {
+          "length": 3.67,
+          "height": 0.91,
+          "mountY": -0.15
+        },
+        "axles": [
+          {
+            "x": -1.25,
+            "radius": 0.59,
+            "drive": true
+          },
+          {
+            "x": 1.25,
+            "radius": 0.59,
+            "drive": true
+          }
+        ],
+        "charge": {
+          "max": 100,
+          "regen": 14.2,
+          "cost": 45,
+          "cooldown": 2.8
+        },
+        "ability": {
+          "type": "shield",
+          "duration": 1.82
+        }
+      },
+      "visual": {
+        "style": "tank",
+        "length": 3.67,
+        "height": 0.91,
+        "nose": 0.46,
+        "cabinX": 0.03,
+        "cabinW": 0.29,
+        "cabinH": 0.75,
+        "spoiler": false,
+        "plow": true,
+        "spikes": true,
+        "antenna": false,
+        "tanks": 2,
+        "wings": true,
+        "thrusters": true,
+        "cage": false,
+        "treads": true,
+        "turret": true,
+        "hover": false,
+        "colors": {
+          "primary": "#8c393b",
+          "secondary": "#4a3528",
+          "glow": "#51f6b5",
+          "metal": "#9c8681"
+        }
+      }
+    },
+    {
+      "id": "sonic_dervish",
+      "name": "Sonic Dervish",
+      "tier": 4,
+      "class": "skimmer",
+      "ability": "boost",
+      "cost": 6000,
+      "tagline": "Spins a halo of sound and rides the echo.",
+      "description": "Spins a halo of sound and rides the echo. A hover-sled drivetrain wrapped in glassy crystal panels. Light, fast, fragile.",
+      "unlockLevel": 3,
+      "upgradeCostFactor": 1.14,
+      "upgradeCaps": {
+        "engine": 7,
+        "grip": 7,
+        "suspension": 5,
+        "armor": 5,
+        "core": 8
+      },
+      "upgradeAffinity": {
+        "engine": 1.04,
+        "grip": 0.98,
+        "suspension": 0.91,
+        "armor": 0.87,
+        "core": 1.08
+      },
+      "stats": {
+        "mass": 727,
+        "power": 10884,
+        "topSpeed": 44.83,
+        "grip": 0.94,
+        "durability": 179,
+        "suspensionStiffness": 24490,
+        "suspensionDamping": 2387,
+        "restLength": 0.33,
+        "chassis": {
+          "length": 3.46,
+          "height": 0.6,
+          "mountY": -0.1
+        },
+        "axles": [
+          {
+            "x": -1.18,
+            "radius": 0.42,
+            "drive": true
+          },
+          {
+            "x": 1.18,
+            "radius": 0.42,
+            "drive": true
+          }
+        ],
+        "charge": {
+          "max": 100,
+          "regen": 14.2,
+          "cost": 38,
+          "cooldown": 1
+        },
+        "ability": {
+          "type": "boost",
+          "duration": 1.4,
+          "thrust": 0.8
+        }
+      },
+      "visual": {
+        "style": "skimmer",
+        "length": 3.46,
+        "height": 0.6,
+        "nose": 0.25,
+        "cabinX": 0.06,
+        "cabinW": 0.36,
+        "cabinH": 0.78,
+        "spoiler": true,
+        "plow": true,
+        "spikes": true,
+        "antenna": true,
+        "tanks": 1,
+        "wings": true,
+        "thrusters": true,
+        "cage": false,
+        "treads": false,
+        "turret": false,
+        "hover": true,
+        "colors": {
+          "primary": "#398c50",
+          "secondary": "#284a3f",
+          "glow": "#e551f6",
+          "metal": "#819c8e"
+        }
+      }
+    },
+    {
+      "id": "gravebloom",
+      "name": "Gravebloom",
+      "tier": 5,
+      "class": "rover",
+      "ability": "ram",
+      "cost": 8000,
+      "tagline": "Petals of iron, roots of lightning.",
+      "description": "Petals of iron, roots of lightning. An all-rounder frame hand-built from whatever Etheria still lets you weld.",
+      "unlockLevel": 4,
+      "upgradeCostFactor": 1.23,
+      "upgradeCaps": {
+        "engine": 7,
+        "grip": 9,
+        "suspension": 8,
+        "armor": 8,
+        "core": 9
+      },
+      "upgradeAffinity": {
+        "engine": 0.98,
+        "grip": 1,
+        "suspension": 1,
+        "armor": 1.04,
+        "core": 0.97
+      },
+      "stats": {
+        "mass": 1036,
+        "power": 14991,
+        "topSpeed": 41.88,
+        "grip": 1,
+        "durability": 257,
+        "suspensionStiffness": 48153,
+        "suspensionDamping": 4195,
+        "restLength": 0.34,
+        "chassis": {
+          "length": 3.29,
+          "height": 0.77,
+          "mountY": -0.12
+        },
+        "axles": [
+          {
+            "x": -1.12,
+            "radius": 0.52,
+            "drive": true
+          },
+          {
+            "x": 1.12,
+            "radius": 0.52,
+            "drive": true
+          }
+        ],
+        "charge": {
+          "max": 100,
+          "regen": 15,
+          "cost": 38,
+          "cooldown": 1.6
+        },
+        "ability": {
+          "type": "ram",
+          "duration": 1.5,
+          "thrust": 0.45,
+          "damageScale": 0.15
+        }
+      },
+      "visual": {
+        "style": "rover",
+        "length": 3.29,
+        "height": 0.77,
+        "nose": 0.36,
+        "cabinX": -0.12,
+        "cabinW": 0.29,
+        "cabinH": 0.6,
+        "spoiler": false,
+        "plow": false,
+        "spikes": true,
+        "antenna": true,
+        "tanks": 1,
+        "wings": true,
+        "thrusters": false,
+        "cage": true,
+        "treads": false,
+        "turret": false,
+        "hover": false,
+        "colors": {
+          "primary": "#893b91",
+          "secondary": "#4c2940",
+          "glow": "#9cf651",
+          "metal": "#a0869d"
+        }
+      }
+    },
+    {
+      "id": "nova_chariot",
+      "name": "Nova Chariot",
+      "tier": 5,
+      "class": "rover",
+      "ability": "boost",
+      "cost": 9200,
+      "tagline": "A small sun chained to an axle.",
+      "description": "A small sun chained to an axle. An all-rounder frame hand-built from whatever Etheria still lets you weld.",
+      "unlockLevel": 4,
+      "upgradeCostFactor": 1.2,
+      "upgradeCaps": {
+        "engine": 9,
+        "grip": 8,
+        "suspension": 8,
+        "armor": 9,
+        "core": 8
+      },
+      "upgradeAffinity": {
+        "engine": 0.97,
+        "grip": 1.01,
+        "suspension": 0.98,
+        "armor": 1.04,
+        "core": 0.98
+      },
+      "stats": {
+        "mass": 998,
+        "power": 15180,
+        "topSpeed": 41.87,
+        "grip": 1,
+        "durability": 243,
+        "suspensionStiffness": 46665,
+        "suspensionDamping": 4053,
+        "restLength": 0.34,
+        "chassis": {
+          "length": 3.36,
+          "height": 0.77,
+          "mountY": -0.12
+        },
+        "axles": [
+          {
+            "x": -1.14,
+            "radius": 0.52,
+            "drive": true
+          },
+          {
+            "x": 1.14,
+            "radius": 0.52,
+            "drive": true
+          }
+        ],
+        "charge": {
+          "max": 100,
+          "regen": 15,
+          "cost": 38,
+          "cooldown": 1
+        },
+        "ability": {
+          "type": "boost",
+          "duration": 1.45,
+          "thrust": 0.8
+        }
+      },
+      "visual": {
+        "style": "rover",
+        "length": 3.36,
+        "height": 0.77,
+        "nose": 0.23,
+        "cabinX": -0.07,
+        "cabinW": 0.35,
+        "cabinH": 0.71,
+        "spoiler": false,
+        "plow": false,
+        "spikes": false,
+        "antenna": false,
+        "tanks": 0,
+        "wings": false,
+        "thrusters": false,
+        "cage": true,
+        "treads": false,
+        "turret": false,
+        "hover": false,
+        "colors": {
+          "primary": "#80913b",
+          "secondary": "#364c29",
+          "glow": "#516cf6",
+          "metal": "#95a086"
+        }
+      }
+    },
+    {
+      "id": "void_harvester",
+      "name": "Void Harvester",
+      "tier": 5,
+      "class": "hauler",
+      "ability": "shield",
+      "cost": 10400,
+      "tagline": "Takes from the dark and asks no questions.",
+      "description": "Takes from the dark and asks no questions. A long, heavy cargo frame carrying tanks, spare wheels and a lot of stubbornness.",
+      "unlockLevel": 4,
+      "upgradeCostFactor": 1.45,
+      "upgradeCaps": {
+        "engine": 9,
+        "grip": 8,
+        "suspension": 8,
+        "armor": 9,
+        "core": 8
+      },
+      "upgradeAffinity": {
+        "engine": 1,
+        "grip": 0.97,
+        "suspension": 1.02,
+        "armor": 1.06,
+        "core": 0.93
+      },
+      "stats": {
+        "mass": 1209,
+        "power": 17830,
+        "topSpeed": 37.45,
+        "grip": 0.99,
+        "durability": 300,
+        "suspensionStiffness": 37661,
+        "suspensionDamping": 3740,
+        "restLength": 0.37,
+        "chassis": {
+          "length": 4.34,
+          "height": 0.92,
+          "mountY": -0.15
+        },
+        "axles": [
+          {
+            "x": -1.65,
+            "radius": 0.57,
+            "drive": true
+          },
+          {
+            "x": -0.09,
+            "radius": 0.57,
+            "drive": true
+          },
+          {
+            "x": 1.48,
+            "radius": 0.57,
+            "drive": true
+          }
+        ],
+        "charge": {
+          "max": 100,
+          "regen": 15,
+          "cost": 45,
+          "cooldown": 2.8
+        },
+        "ability": {
+          "type": "shield",
+          "duration": 1.9
+        }
+      },
+      "visual": {
+        "style": "hauler",
+        "length": 4.34,
+        "height": 0.92,
+        "nose": 0.34,
+        "cabinX": 0.05,
+        "cabinW": 0.26,
+        "cabinH": 0.74,
+        "spoiler": false,
+        "plow": true,
+        "spikes": true,
+        "antenna": true,
+        "tanks": 2,
+        "wings": true,
+        "thrusters": false,
+        "cage": false,
+        "treads": false,
+        "turret": false,
+        "hover": false,
+        "colors": {
+          "primary": "#3b6791",
+          "secondary": "#292c4c",
+          "glow": "#f66551",
+          "metal": "#868ea0"
+        }
+      }
+    },
+    {
+      "id": "astral_manta",
+      "name": "Astral Manta",
+      "tier": 5,
+      "class": "skimmer",
+      "ability": "glide",
+      "cost": 11600,
+      "tagline": "Glides on currents only it can see.",
+      "description": "Glides on currents only it can see. A hover-sled drivetrain wrapped in glassy crystal panels. Light, fast, fragile.",
+      "unlockLevel": 4,
+      "upgradeCostFactor": 1.34,
+      "upgradeCaps": {
+        "engine": 8,
+        "grip": 7,
+        "suspension": 7,
+        "armor": 6,
+        "core": 8
+      },
+      "upgradeAffinity": {
+        "engine": 1.01,
+        "grip": 0.96,
+        "suspension": 0.89,
+        "armor": 0.84,
+        "core": 1.11
+      },
+      "stats": {
+        "mass": 878,
+        "power": 14818,
+        "topSpeed": 46.31,
+        "grip": 0.93,
+        "durability": 206,
+        "suspensionStiffness": 29932,
+        "suspensionDamping": 2900,
+        "restLength": 0.34,
+        "chassis": {
+          "length": 3.8,
+          "height": 0.68,
+          "mountY": -0.11
+        },
+        "axles": [
+          {
+            "x": -1.29,
+            "radius": 0.44,
+            "drive": true
+          },
+          {
+            "x": 1.29,
+            "radius": 0.44,
+            "drive": true
+          }
+        ],
+        "charge": {
+          "max": 100,
+          "regen": 15,
+          "cost": 32,
+          "cooldown": 1
+        },
+        "ability": {
+          "type": "glide",
+          "duration": 2.2,
+          "gravityScale": 0.32
+        }
+      },
+      "visual": {
+        "style": "skimmer",
+        "length": 3.8,
+        "height": 0.68,
+        "nose": 0.46,
+        "cabinX": -0.01,
+        "cabinW": 0.37,
+        "cabinH": 0.65,
+        "spoiler": false,
+        "plow": false,
+        "spikes": false,
+        "antenna": false,
+        "tanks": 2,
+        "wings": true,
+        "thrusters": true,
+        "cage": false,
+        "treads": false,
+        "turret": false,
+        "hover": true,
+        "colors": {
+          "primary": "#913b4e",
+          "secondary": "#4c3129",
+          "glow": "#51f695",
+          "metal": "#a08686"
+        }
+      }
+    },
+    {
+      "id": "eclipsed_ursa",
+      "name": "Eclipsed Ursa",
+      "tier": 5,
+      "class": "tank",
+      "ability": "ram",
+      "cost": 12800,
+      "tagline": "A bear of black glass and patience.",
+      "description": "A bear of black glass and patience. A tracked fortress. Slow to turn, impossible to ignore, armored to the skyward edge.",
+      "unlockLevel": 4,
+      "upgradeCostFactor": 1.63,
+      "upgradeCaps": {
+        "engine": 7,
+        "grip": 10,
+        "suspension": 9,
+        "armor": 9,
+        "core": 8
+      },
+      "upgradeAffinity": {
+        "engine": 0.98,
+        "grip": 1.07,
+        "suspension": 1.14,
+        "armor": 1.2,
+        "core": 1
+      },
+      "stats": {
+        "mass": 1421,
+        "power": 18659,
+        "topSpeed": 34.54,
+        "grip": 1.11,
+        "durability": 326,
+        "suspensionStiffness": 72174,
+        "suspensionDamping": 7447,
+        "restLength": 0.37,
+        "chassis": {
+          "length": 3.84,
+          "height": 0.97,
+          "mountY": -0.16
+        },
+        "axles": [
+          {
+            "x": -1.31,
+            "radius": 0.67,
+            "drive": true
+          },
+          {
+            "x": 1.31,
+            "radius": 0.67,
+            "drive": true
+          }
+        ],
+        "charge": {
+          "max": 100,
+          "regen": 15,
+          "cost": 38,
+          "cooldown": 1.6
+        },
+        "ability": {
+          "type": "ram",
+          "duration": 1.5,
+          "thrust": 0.45,
+          "damageScale": 0.15
+        }
+      },
+      "visual": {
+        "style": "tank",
+        "length": 3.84,
+        "height": 0.97,
+        "nose": 0.29,
+        "cabinX": -0.04,
+        "cabinW": 0.25,
+        "cabinH": 0.86,
+        "spoiler": false,
+        "plow": true,
+        "spikes": false,
+        "antenna": false,
+        "tanks": 2,
+        "wings": false,
+        "thrusters": false,
+        "cage": false,
+        "treads": true,
+        "turret": true,
+        "hover": false,
+        "colors": {
+          "primary": "#3b9142",
+          "secondary": "#294c3b",
+          "glow": "#c651f6",
+          "metal": "#86a08d"
+        }
+      }
+    },
+    {
+      "id": "halcyon_drifter",
+      "name": "Halcyon Drifter",
+      "tier": 5,
+      "class": "sled",
+      "ability": "glide",
+      "cost": 14000,
+      "tagline": "Calm in the storm, weightless in the fall.",
+      "description": "Calm in the storm, weightless in the fall. A low-slung hover sled tuned for long, drifting airtime.",
+      "unlockLevel": 4,
+      "upgradeCostFactor": 1.36,
+      "upgradeCaps": {
+        "engine": 9,
+        "grip": 8,
+        "suspension": 9,
+        "armor": 7,
+        "core": 9
+      },
+      "upgradeAffinity": {
+        "engine": 1,
+        "grip": 1.01,
+        "suspension": 1.03,
+        "armor": 0.9,
+        "core": 1.07
+      },
+      "stats": {
+        "mass": 966,
+        "power": 15218,
+        "topSpeed": 44.74,
+        "grip": 1.02,
+        "durability": 230,
+        "suspensionStiffness": 35011,
+        "suspensionDamping": 3290,
+        "restLength": 0.34,
+        "chassis": {
+          "length": 3.71,
+          "height": 0.67,
+          "mountY": -0.11
+        },
+        "axles": [
+          {
+            "x": -1.26,
+            "radius": 0.49,
+            "drive": true
+          },
+          {
+            "x": 1.26,
+            "radius": 0.49,
+            "drive": true
+          }
+        ],
+        "charge": {
+          "max": 100,
+          "regen": 15,
+          "cost": 32,
+          "cooldown": 1
+        },
+        "ability": {
+          "type": "glide",
+          "duration": 2.2,
+          "gravityScale": 0.32
+        }
+      },
+      "visual": {
+        "style": "sled",
+        "length": 3.71,
+        "height": 0.67,
+        "nose": 0.31,
+        "cabinX": -0.05,
+        "cabinW": 0.28,
+        "cabinH": 0.65,
+        "spoiler": false,
+        "plow": false,
+        "spikes": true,
+        "antenna": true,
+        "tanks": 2,
+        "wings": true,
+        "thrusters": true,
+        "cage": false,
+        "treads": false,
+        "turret": false,
+        "hover": true,
+        "colors": {
+          "primary": "#5b3b91",
+          "secondary": "#45294c",
+          "glow": "#f6f651",
+          "metal": "#9486a0"
+        }
+      }
+    },
+    {
+      "id": "aether_leviathan",
+      "name": "Aether Leviathan",
+      "tier": 6,
+      "class": "hauler",
+      "ability": "shield",
+      "cost": 20000,
+      "tagline": "A fortress that learned how to breathe.",
+      "description": "A fortress that learned how to breathe. A long, heavy cargo frame carrying tanks, spare wheels and a lot of stubbornness.",
+      "unlockLevel": 5,
+      "upgradeCostFactor": 1.62,
+      "upgradeCaps": {
+        "engine": 9,
+        "grip": 9,
+        "suspension": 9,
+        "armor": 10,
+        "core": 8
+      },
+      "upgradeAffinity": {
+        "engine": 1.07,
+        "grip": 0.95,
+        "suspension": 1.02,
+        "armor": 1.06,
+        "core": 0.92
+      },
+      "stats": {
+        "mass": 1436,
+        "power": 23828,
+        "topSpeed": 38.88,
+        "grip": 1,
+        "durability": 358,
+        "suspensionStiffness": 40589,
+        "suspensionDamping": 4231,
+        "restLength": 0.38,
+        "chassis": {
+          "length": 4.4,
+          "height": 1.04,
+          "mountY": -0.17
+        },
+        "axles": [
+          {
+            "x": -1.67,
+            "radius": 0.57,
+            "drive": true
+          },
+          {
+            "x": -0.09,
+            "radius": 0.57,
+            "drive": true
+          },
+          {
+            "x": 1.5,
+            "radius": 0.57,
+            "drive": true
+          }
+        ],
+        "charge": {
+          "max": 100,
+          "regen": 15.8,
+          "cost": 45,
+          "cooldown": 2.8
+        },
+        "ability": {
+          "type": "shield",
+          "duration": 1.98
+        }
+      },
+      "visual": {
+        "style": "hauler",
+        "length": 4.4,
+        "height": 1.04,
+        "nose": 0.32,
+        "cabinX": -0.07,
+        "cabinW": 0.31,
+        "cabinH": 0.69,
+        "spoiler": true,
+        "plow": true,
+        "spikes": false,
+        "antenna": true,
+        "tanks": 1,
+        "wings": true,
+        "thrusters": false,
+        "cage": false,
+        "treads": false,
+        "turret": false,
+        "hover": false,
+        "colors": {
+          "primary": "#94953d",
+          "secondary": "#3f4f2a",
+          "glow": "#518cf6",
+          "metal": "#9ea38a"
+        }
+      }
+    },
+    {
+      "id": "celestial_ruin",
+      "name": "Celestial Ruin",
+      "tier": 6,
+      "class": "tank",
+      "ability": "ram",
+      "cost": 22500,
+      "tagline": "Fallen sky, still angry.",
+      "description": "Fallen sky, still angry. A tracked fortress. Slow to turn, impossible to ignore, armored to the skyward edge.",
+      "unlockLevel": 5,
+      "upgradeCostFactor": 1.82,
+      "upgradeCaps": {
+        "engine": 7,
+        "grip": 10,
+        "suspension": 10,
+        "armor": 10,
+        "core": 9
+      },
+      "upgradeAffinity": {
+        "engine": 1.02,
+        "grip": 1.06,
+        "suspension": 1.11,
+        "armor": 1.21,
+        "core": 1.02
+      },
+      "stats": {
+        "mass": 1742,
+        "power": 24915,
+        "topSpeed": 36.39,
+        "grip": 1.14,
+        "durability": 399,
+        "suspensionStiffness": 82919,
+        "suspensionDamping": 8838,
+        "restLength": 0.38,
+        "chassis": {
+          "length": 4.19,
+          "height": 1.04,
+          "mountY": -0.17
+        },
+        "axles": [
+          {
+            "x": -1.42,
+            "radius": 0.74,
+            "drive": true
+          },
+          {
+            "x": 1.42,
+            "radius": 0.74,
+            "drive": true
+          }
+        ],
+        "charge": {
+          "max": 100,
+          "regen": 15.8,
+          "cost": 38,
+          "cooldown": 1.6
+        },
+        "ability": {
+          "type": "ram",
+          "duration": 1.56,
+          "thrust": 0.45,
+          "damageScale": 0.15
+        }
+      },
+      "visual": {
+        "style": "tank",
+        "length": 4.19,
+        "height": 1.04,
+        "nose": 0.24,
+        "cabinX": 0.08,
+        "cabinW": 0.33,
+        "cabinH": 0.84,
+        "spoiler": false,
+        "plow": true,
+        "spikes": true,
+        "antenna": false,
+        "tanks": 0,
+        "wings": false,
+        "thrusters": false,
+        "cage": false,
+        "treads": true,
+        "turret": true,
+        "hover": false,
+        "colors": {
+          "primary": "#3d7b95",
+          "secondary": "#2a344f",
+          "glow": "#f6515c",
+          "metal": "#8a96a3"
+        }
+      }
+    },
+    {
+      "id": "oblivion_fang",
+      "name": "Oblivion Fang",
+      "tier": 6,
+      "class": "racer",
+      "ability": "boost",
+      "cost": 25000,
+      "tagline": "The last thing the horizon sees.",
+      "description": "The last thing the horizon sees. A wedge of speed with the bare minimum of everything except engine.",
+      "unlockLevel": 5,
+      "upgradeCostFactor": 1.45,
+      "upgradeCaps": {
+        "engine": 10,
+        "grip": 10,
+        "suspension": 10,
+        "armor": 8,
+        "core": 9
+      },
+      "upgradeAffinity": {
+        "engine": 1.17,
+        "grip": 1.02,
+        "suspension": 0.96,
+        "armor": 0.84,
+        "core": 1.04
+      },
+      "stats": {
+        "mass": 1101,
+        "power": 22454,
+        "topSpeed": 54.44,
+        "grip": 0.95,
+        "durability": 254,
+        "suspensionStiffness": 63425,
+        "suspensionDamping": 4254,
+        "restLength": 0.35,
+        "chassis": {
+          "length": 3.71,
+          "height": 0.72,
+          "mountY": -0.12
+        },
+        "axles": [
+          {
+            "x": -1.26,
+            "radius": 0.63,
+            "drive": true
+          },
+          {
+            "x": 1.26,
+            "radius": 0.51,
+            "drive": true
+          }
+        ],
+        "charge": {
+          "max": 100,
+          "regen": 15.8,
+          "cost": 38,
+          "cooldown": 1
+        },
+        "ability": {
+          "type": "boost",
+          "duration": 1.5,
+          "thrust": 0.8
+        }
+      },
+      "visual": {
+        "style": "racer",
+        "length": 3.71,
+        "height": 0.72,
+        "nose": 0.22,
+        "cabinX": -0.07,
+        "cabinW": 0.28,
+        "cabinH": 0.63,
+        "spoiler": true,
+        "plow": false,
+        "spikes": true,
+        "antenna": false,
+        "tanks": 0,
+        "wings": false,
+        "thrusters": true,
+        "cage": false,
+        "treads": false,
+        "turret": false,
+        "hover": false,
+        "colors": {
+          "primary": "#953d61",
+          "secondary": "#4f2b2a",
+          "glow": "#51f676",
+          "metal": "#a38a8f"
+        }
+      }
+    },
+    {
+      "id": "starfall_serpent",
+      "name": "Starfall Serpent",
+      "tier": 6,
+      "class": "crawler",
+      "ability": "jump",
+      "cost": 27500,
+      "tagline": "Wears a comet for a spine.",
+      "description": "Wears a comet for a spine. An articulated six-wheel chassis that walks over rubble the others have to jump.",
+      "unlockLevel": 5,
+      "upgradeCostFactor": 1.55,
+      "upgradeCaps": {
+        "engine": 9,
+        "grip": 10,
+        "suspension": 10,
+        "armor": 9,
+        "core": 8
+      },
+      "upgradeAffinity": {
+        "engine": 1.01,
+        "grip": 1.04,
+        "suspension": 1.17,
+        "armor": 1.02,
+        "core": 0.98
+      },
+      "stats": {
+        "mass": 1291,
+        "power": 20840,
+        "topSpeed": 39.44,
+        "grip": 1.08,
+        "durability": 318,
+        "suspensionStiffness": 46194,
+        "suspensionDamping": 4102,
+        "restLength": 0.35,
+        "chassis": {
+          "length": 4.09,
+          "height": 0.88,
+          "mountY": -0.14
+        },
+        "axles": [
+          {
+            "x": -1.55,
+            "radius": 0.52,
+            "drive": true
+          },
+          {
+            "x": -0.08,
+            "radius": 0.52,
+            "drive": true
+          },
+          {
+            "x": 1.39,
+            "radius": 0.52,
+            "drive": true
+          }
+        ],
+        "charge": {
+          "max": 100,
+          "regen": 15.8,
+          "cost": 32,
+          "cooldown": 0.5
+        },
+        "ability": {
+          "type": "jump",
+          "jumpVelocity": 6.26
+        }
+      },
+      "visual": {
+        "style": "crawler",
+        "length": 4.09,
+        "height": 0.88,
+        "nose": 0.42,
+        "cabinX": -0.07,
+        "cabinW": 0.36,
+        "cabinH": 0.72,
+        "spoiler": false,
+        "plow": false,
+        "spikes": false,
+        "antenna": false,
+        "tanks": 1,
+        "wings": false,
+        "thrusters": false,
+        "cage": false,
+        "treads": false,
+        "turret": false,
+        "hover": false,
+        "colors": {
+          "primary": "#47953d",
+          "secondary": "#2a4f36",
+          "glow": "#a651f6",
+          "metal": "#8aa38c"
+        }
+      }
+    },
+    {
+      "id": "null_sovereign",
+      "name": "Null Sovereign",
+      "tier": 6,
+      "class": "tank",
+      "ability": "shield",
+      "cost": 30000,
+      "tagline": "A crown of void around a core of stubborn light.",
+      "description": "A crown of void around a core of stubborn light. A tracked fortress. Slow to turn, impossible to ignore, armored to the skyward edge.",
+      "unlockLevel": 5,
+      "upgradeCostFactor": 1.87,
+      "upgradeCaps": {
+        "engine": 8,
+        "grip": 9,
+        "suspension": 10,
+        "armor": 10,
+        "core": 9
+      },
+      "upgradeAffinity": {
+        "engine": 1.03,
+        "grip": 1.02,
+        "suspension": 1.13,
+        "armor": 1.24,
+        "core": 1.04
+      },
+      "stats": {
+        "mass": 1683,
+        "power": 24439,
+        "topSpeed": 36.23,
+        "grip": 1.12,
+        "durability": 391,
+        "suspensionStiffness": 79224,
+        "suspensionDamping": 8492,
+        "restLength": 0.38,
+        "chassis": {
+          "length": 4.16,
+          "height": 1.06,
+          "mountY": -0.17
+        },
+        "axles": [
+          {
+            "x": -1.41,
+            "radius": 0.7,
+            "drive": true
+          },
+          {
+            "x": 1.41,
+            "radius": 0.7,
+            "drive": true
+          }
+        ],
+        "charge": {
+          "max": 100,
+          "regen": 15.8,
+          "cost": 45,
+          "cooldown": 2.8
+        },
+        "ability": {
+          "type": "shield",
+          "duration": 1.98
+        }
+      },
+      "visual": {
+        "style": "tank",
+        "length": 4.16,
+        "height": 1.06,
+        "nose": 0.36,
+        "cabinX": -0.06,
+        "cabinW": 0.3,
+        "cabinH": 0.63,
+        "spoiler": true,
+        "plow": true,
+        "spikes": false,
+        "antenna": true,
+        "tanks": 2,
+        "wings": true,
+        "thrusters": false,
+        "cage": false,
+        "treads": true,
+        "turret": true,
+        "hover": false,
+        "colors": {
+          "primary": "#4c3d95",
+          "secondary": "#412a4f",
+          "glow": "#f6d651",
+          "metal": "#938aa3"
+        }
+      }
+    },
+    {
+      "id": "radiant_chimera",
+      "name": "Radiant Chimera",
+      "tier": 6,
+      "class": "rover",
+      "ability": "boost",
+      "cost": 32500,
+      "tagline": "Three engines, four impossible ideas.",
+      "description": "Three engines, four impossible ideas. An all-rounder frame hand-built from whatever Etheria still lets you weld.",
+      "unlockLevel": 5,
+      "upgradeCostFactor": 1.35,
+      "upgradeCaps": {
+        "engine": 10,
+        "grip": 9,
+        "suspension": 8,
+        "armor": 9,
+        "core": 9
+      },
+      "upgradeAffinity": {
+        "engine": 0.99,
+        "grip": 1.01,
+        "suspension": 0.99,
+        "armor": 0.99,
+        "core": 1.01
+      },
+      "stats": {
+        "mass": 1211,
+        "power": 20575,
+        "topSpeed": 44.04,
+        "grip": 1.01,
+        "durability": 293,
+        "suspensionStiffness": 63147,
+        "suspensionDamping": 5194,
+        "restLength": 0.35,
+        "chassis": {
+          "length": 3.7,
+          "height": 0.85,
+          "mountY": -0.14
+        },
+        "axles": [
+          {
+            "x": -1.26,
+            "radius": 0.54,
+            "drive": true
+          },
+          {
+            "x": 1.26,
+            "radius": 0.54,
+            "drive": true
+          }
+        ],
+        "charge": {
+          "max": 100,
+          "regen": 15.8,
+          "cost": 38,
+          "cooldown": 1
+        },
+        "ability": {
+          "type": "boost",
+          "duration": 1.5,
+          "thrust": 0.8
+        }
+      },
+      "visual": {
+        "style": "rover",
+        "length": 3.7,
+        "height": 0.85,
+        "nose": 0.46,
+        "cabinX": 0.1,
+        "cabinW": 0.24,
+        "cabinH": 0.82,
+        "spoiler": false,
+        "plow": false,
+        "spikes": false,
+        "antenna": false,
+        "tanks": 0,
+        "wings": true,
+        "thrusters": false,
+        "cage": true,
+        "treads": false,
+        "turret": false,
+        "hover": false,
+        "colors": {
+          "primary": "#95663d",
+          "secondary": "#4f4b2a",
+          "glow": "#51e5f6",
+          "metal": "#a39b8a"
+        }
+      }
+    },
+    {
+      "id": "the_ephemeral",
+      "name": "The Ephemeral",
+      "tier": 6,
+      "class": "skimmer",
+      "ability": "glide",
+      "cost": 35000,
+      "tagline": "It was never here. It is already gone.",
+      "description": "It was never here. It is already gone. A hover-sled drivetrain wrapped in glassy crystal panels. Light, fast, fragile.",
+      "unlockLevel": 5,
+      "upgradeCostFactor": 1.49,
+      "upgradeCaps": {
+        "engine": 9,
+        "grip": 9,
+        "suspension": 8,
+        "armor": 9,
+        "core": 9
+      },
+      "upgradeAffinity": {
+        "engine": 1.03,
+        "grip": 0.92,
+        "suspension": 0.86,
+        "armor": 0.84,
+        "core": 1.16
+      },
+      "stats": {
+        "mass": 1036,
+        "power": 19976,
+        "topSpeed": 50.2,
+        "grip": 0.96,
+        "durability": 271,
+        "suspensionStiffness": 35964,
+        "suspensionDamping": 3453,
+        "restLength": 0.35,
+        "chassis": {
+          "length": 4.05,
+          "height": 0.73,
+          "mountY": -0.12
+        },
+        "axles": [
+          {
+            "x": -1.38,
+            "radius": 0.51,
+            "drive": true
+          },
+          {
+            "x": 1.38,
+            "radius": 0.51,
+            "drive": true
+          }
+        ],
+        "charge": {
+          "max": 100,
+          "regen": 15.8,
+          "cost": 32,
+          "cooldown": 1
+        },
+        "ability": {
+          "type": "glide",
+          "duration": 2.28,
+          "gravityScale": 0.32
+        }
+      },
+      "visual": {
+        "style": "skimmer",
+        "length": 4.05,
+        "height": 0.73,
+        "nose": 0.32,
+        "cabinX": 0.01,
+        "cabinW": 0.38,
+        "cabinH": 0.84,
+        "spoiler": false,
+        "plow": false,
+        "spikes": false,
+        "antenna": true,
+        "tanks": 1,
+        "wings": true,
+        "thrusters": true,
+        "cage": false,
+        "treads": false,
+        "turret": false,
+        "hover": true,
+        "colors": {
+          "primary": "#3d9580",
+          "secondary": "#2a484f",
+          "glow": "#f651b5",
+          "metal": "#8aa3a2"
+        }
+      }
+    }
+  ]
+}

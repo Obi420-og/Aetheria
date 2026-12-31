@@ -1,0 +1,40 @@
+{
+  "name": "aetheria",
+  "productName": "Aetheria",
+  "version": "0.1.0",
+  "description": "A from-scratch, side-scrolling vehicle survival game set in the shattered world of Etheria.",
+  "author": "Obi420-og",
+  "license": "MIT",
+  "private": true,
+  "type": "module",
+  "main": "electron/main.mjs",
+  "repository": {
+    "type": "git",
+    "url": "git+ssh://git@github.com/Obi420-og/Aetheria.git"
+  },
+  "homepage": "https://github.com/Obi420-og/Aetheria",
+  "bugs": {
+    "url": "https://github.com/Obi420-og/Aetheria/issues"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node scripts/serve.mjs",
+    "desktop": "electron .",
+    "test": "node --test",
+    "validate": "node scripts/validate-data.mjs",
+    "balance": "node scripts/balance.mjs",
+    "report": "node scripts/balance.mjs --write",
+    "preview": "node scripts/preview.mjs",
+    "dist": "electron-builder",
+    "dist:mac": "electron-builder --mac",
+    "dist:win": "electron-builder --win",
+    "dist:linux": "electron-builder --linux"
+  },
+  "devDependencies": {
+    "electron": "45.8.3",
+    "electron-builder": "26.18.0",
+    "playwright-core": "1.66.1"
+  }
+}

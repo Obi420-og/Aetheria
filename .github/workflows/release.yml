@@ -1,0 +1,79 @@
+name: Release
+
+on:
+  push:
+    tags:
+      - 'v*'
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    name: Build ${{ matrix.platform }} artifacts
+    runs-on: ${{ matrix.os }}
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - os: windows-latest
+            platform: win
+            command: electron-builder --win --x64 --publish never
+            artifacts: |
+              dist/*.exe
+          - os: ubuntu-latest
+            platform: linux
+            command: electron-builder --linux --x64 --publish never
+            artifacts: |
+              dist/*.AppImage
+              dist/*.tar.gz
+          - os: macos-latest
+            platform: mac
+            command: electron-builder --mac --x64 --arm64 --publish never
+            artifacts: |
+              dist/*.dmg
+              dist/*.zip
+    env:
+      GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      CSC_IDENTITY_AUTO_DISCOVERY: 'false'
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+
+      - name: Install dependencies
+        run: npm ci --no-audit --no-fund
+
+      - name: Build with electron-builder
+        run: npx ${{ matrix.command }}
+
+      - name: Upload installers
+        uses: actions/upload-artifact@v4
+        with:
+          name: aetheria-${{ matrix.platform }}
+          path: ${{ matrix.artifacts }}
+          if-no-files-found: error
+
+  release:
+    name: Publish GitHub release
+    needs: build
+    runs-on: ubuntu-latest
+    steps:
+      - name: Download all installers
+        uses: actions/download-artifact@v4
+        with:
+          path: release-assets
+          merge-multiple: true
+
+      - name: Create release
+        uses: softprops/action-gh-release@v2
+        with:
+          name: Aetheria ${{ github.ref_name }}
+          files: release-assets/**
+          generate_release_notes: true
+          fail_on_unmatched_files: true

@@ -1,0 +1,70 @@
+appId: world.etheria.aetheria
+productName: Aetheria
+copyright: Copyright © 2026 Obi420-og
+
+directories:
+  output: dist
+  buildResources: build
+
+files:
+  - electron/**/*
+  - src/**/*
+  - data/**/*
+  - package.json
+  - build/icon.png
+  - "!**/*.map"
+
+asar: false
+
+win:
+  target:
+    - target: nsis
+      arch:
+        - x64
+  icon: build/icon.png
+
+nsis:
+  oneClick: false
+  perMachine: false
+  allowToChangeInstallationDirectory: true
+  createDesktopShortcut: true
+  createStartMenuShortcut: true
+  shortcutName: Aetheria
+  artifactName: "${productName}-Setup-${version}-${arch}.${ext}"
+
+linux:
+  target:
+    - target: AppImage
+      arch:
+        - x64
+    - target: tar.gz
+      arch:
+        - x64
+  icon: build/icon.png
+  category: Game
+  maintainer: Obi420-og <Obi420-og@users.noreply.github.com>
+  synopsis: Aetheria — vehicle survival across Etheria
+  artifactName: "${productName}-${version}-${arch}.${ext}"
+
+mac:
+  target:
+    - target: dmg
+      arch:
+        - x64
+        - arm64
+    - target: zip
+      arch:
+        - x64
+        - arm64
+  icon: build/icon.png
+  category: public.app-category.games
+  identity: null
+  hardenedRuntime: false
+  gatekeeperAssess: false
+  artifactName: "${productName}-${version}-${os}-${arch}.${ext}"
+
+publish:
+  provider: github
+  owner: Obi420-og
+  repo: Aetheria
+  releaseType: release

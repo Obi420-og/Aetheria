@@ -1,0 +1,104 @@
+:root {
+  color-scheme: dark;
+  --bg: #000000;
+  --cyan: #67f2ff;
+  --violet: #b37bff;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  background: var(--bg);
+  font-family: 'Avenir Next', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif;
+}
+
+body {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+#game {
+  display: block;
+  touch-action: none;
+  user-select: none;
+  outline: none;
+  background: #000;
+  box-shadow: 0 0 90px rgba(103, 242, 255, 0.12);
+}
+
+.boot {
+  position: fixed;
+  inset: 0;
+  z-index: 10;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background:
+    radial-gradient(circle at 70% 30%, rgba(103, 242, 255, 0.12), transparent 45%),
+    radial-gradient(circle at 25% 75%, rgba(179, 123, 255, 0.14), transparent 45%),
+    #04050d;
+  opacity: 1;
+  transition: opacity 0.45s ease;
+}
+
+.boot.hidden {
+  opacity: 0;
+  pointer-events: none;
+}
+
+.boot-inner {
+  text-align: center;
+}
+
+.boot-mark {
+  font-size: 42px;
+  color: var(--cyan);
+  text-shadow: 0 0 28px rgba(103, 242, 255, 0.9);
+  animation: bootPulse 1.6s ease-in-out infinite;
+}
+
+.boot-title {
+  margin-top: 8px;
+  font-size: 58px;
+  font-weight: 800;
+  letter-spacing: 14px;
+  color: #e9f1ff;
+  text-shadow: 0 0 36px rgba(103, 242, 255, 0.65);
+}
+
+.boot-sub {
+  margin-top: 14px;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 4px;
+  color: #62708f;
+}
+
+.boot.error .boot-sub {
+  color: #ff6b84;
+  letter-spacing: 1.5px;
+  max-width: 640px;
+  line-height: 1.6;
+}
+
+@keyframes bootPulse {
+  0%,
+  100% {
+    opacity: 0.55;
+    transform: scale(0.96);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1.04);
+  }
+}
